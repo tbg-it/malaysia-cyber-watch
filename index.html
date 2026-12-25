@@ -19,15 +19,20 @@ body{margin:0 auto;max-width:1024px;min-height:100vh;background:var(--bg);color:
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
 </head><body>
 <style>
-header{background:#0a2038;color:#fff;padding-top:22px}
+#top,#hero{background:#0a2038;color:#fff}#top{position:sticky;top:0;z-index:3;padding-block:18px 14px}
+#row{display:flex;align-items:center;justify-content:space-between;gap:12px}
 h1{font-size:clamp(28px,7.5vw,42px);line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em}
 #scan{color:#b9cbe0;font-size:14px;margin:8px 0 0}
-#lvl{margin:16px 0 0;font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}#lvl:empty{display:none}
+#go{flex:none;font:600 14px Poppins,system-ui,sans-serif;color:#06310f;background:#a5efb2;border:0;border-radius:6px;min-height:44px;padding:0 14px;cursor:pointer}
+#go:disabled{background:#35604a;color:#e3f5e8;cursor:default}#go:focus-visible{outline-color:#fff}
+#prog{color:#fff;font-size:13px;margin:8px 0 0}#prog:empty{display:none}
+@media (max-width:480px){#row #lvl{font-size:13px;gap:4px 6px}#lvl b{padding:1px 8px}#row{gap:8px}#go{font-size:13px;padding:0 10px}}
+#lvl{margin:10px 0 0;font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}#lvl:empty{display:none}
 #lvl b{font-weight:600;border-radius:5px;padding:2px 10px;background:var(--lv);color:var(--on)}
 .low{--lv:#ffdd2d;--on:#241d00}.medium{--lv:#ff9f0a;--on:#2a1600}.high{--lv:#d3151e;--on:#fff}.critical{--lv:#e3000f;--on:#fff}
 #lvl .critical{animation:glow 1.4s ease-in-out infinite alternate}
 @keyframes glow{from{box-shadow:0 0 6px 1px #ff5a5a}to{box-shadow:0 0 18px 6px #ff2b2b}}
-#chart{margin:18px 0 0;padding-bottom:18px}#chart h2{font-size:18px;font-weight:600;margin:0;line-height:1.3}
+#chart{padding-block:4px 18px}#chart h2{font-size:18px;font-weight:600;margin:0;line-height:1.3}
 #chart p{margin:2px 0 0;font-size:13px;color:#b9cbe0}#chart a{color:#9cc4ff}
 #bars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 12px;margin:14px 0 0}
 #bars div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:150px;border-bottom:1px solid #35516f;font-size:15px;font-weight:600}
@@ -35,14 +40,16 @@ h1{font-size:clamp(28px,7.5vw,42px);line-height:1.08;margin:0;font-weight:600;le
 #mon{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 12px;margin-top:6px;text-align:center;font-size:14px;color:#d5e1ee}
 #mon small{color:#b9cbe0;margin:0}
 </style>
-<header><div class="in">
+<header id="top"><div class="in">
 <h1>Malaysia cyber watch</h1>
-<p id="scan">Connecting to the feed</p>
-<p id="lvl"></p>
-<section id="chart" hidden><h2>Malaysia Cyber Alert Level</h2><p>Latest 4 months, showing the level in force at each month's end, or now</p><div id="bars" role="img"></div><div id="mon" aria-hidden="true"></div></section>
+<div id="row"><div><p id="scan">Connecting to the feed</p><p id="lvl"></p></div><button id="go">Check now</button></div>
+<p id="prog" role="status"></p>
 </div></header>
+<div id="hero"><div class="in">
+<section id="chart" hidden><h2>Malaysia Cyber Alert Level</h2><p>Latest 4 months, showing the level in force at each month's end, or now</p><div id="bars" role="img"></div><div id="mon" aria-hidden="true"></div></section>
+</div></div>
 <style>
-nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav{position:sticky;top:var(--top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
 nav .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 nav button{font:500 15px Poppins,system-ui,sans-serif;color:var(--mute);background:none;border:0;border-bottom:3px solid transparent;min-height:50px;cursor:pointer}
 nav button[aria-pressed=true]{color:var(--ink);border-color:var(--act)}
@@ -63,8 +70,8 @@ small{display:block;font-size:13px;color:var(--mute);margin-top:2px;overflow-wra
 li mark{background:var(--act);color:var(--bg);font-size:13px;font-weight:500;border-radius:4px;padding:0 6px;margin-left:6px}
 li a.arm{background:var(--press)}li a.arm .src{color:var(--act);font-weight:500}
 #msg{padding:28px 0;color:var(--mute)}
-footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute);padding-block:14px 32px}
-footer p{margin:0 0 6px;max-width:66ch}
+footer{border-top:1px solid var(--line);font-size:11.5px;line-height:1.5;color:var(--mute);padding-block:14px 32px}
+footer p{margin:0 0 4px}#by{margin-top:1.7em}
 #more{font:500 15px Poppins,system-ui,sans-serif;width:100%;min-height:46px;border:1px solid var(--line);border-radius:8px;background:none;color:var(--ink);margin-bottom:20px;cursor:pointer}
 </style>
 <nav aria-label="Category"><div class="in">
@@ -76,7 +83,7 @@ footer p{margin:0 0 6px;max-width:66ch}
 <ol id="list"></ol>
 <button id="more" hidden>Show older posts</button>
 </main>
-<footer><div class="in"><p>Double-tap a headline to open the original source in a new tab.</p><p>Times are Malaysia time: the news source's own time when it gives one, otherwise the time of the scan that found it.</p><p>Threat levels use a simplified scale. Officially, Low is Rendah, Medium is Sederhana and High is Waspada (step 3 of 5). Critical covers the two steps above.</p><p>Compiled by automated web scans around 6am, 12pm and 6pm, Malaysia time. Headlines are short paraphrases, so check the source before acting.</p><p>An independent news summary, not an official government service.</p></div></footer>
+<footer><div class="in"><p>Double-tap a headline to open its source in a new tab.</p><p>News is scanned automatically every hour from 7am to 6pm, Malaysia time. Tap the green button to load the latest posts.</p><p>The time under each date is the source's own time if it gives one, otherwise the time our scan found it.</p><p>Alert levels: Low is Rendah, Medium is Sederhana, High is Waspada (step 3 of 5). Critical covers the two steps above.</p><p>Headlines are short paraphrases compiled automatically, so check the source before acting. This is not an official government service.</p><p id="by">Courtesy of IT Department - The BIG Group. For Organization Internal Reference Only.</p></div></footer>
 <script>
 {
 const $=i=>document.getElementById(i), M='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
@@ -92,6 +99,8 @@ let tab=load('cw-tab')||'all', posts=[], n=60, armed=null, timer;
 const KINDS=['incident','measure','warning'];
 
 const order=v=>v.sort((a,b)=>{const x=a.date+clock(a)+a.added,y=b.date+clock(b)+b.added;return x<y?1:x>y?-1:0});
+// Tabs lock right under the top bar, whatever its height.
+const topBar=new ResizeObserver(()=>document.documentElement.style.setProperty('--top',$('top').offsetHeight+'px'));topBar.observe($('top'));
 function disarm(){clearTimeout(timer);if(!armed)return;armed.classList.remove('arm');armed.querySelector('.src').textContent=armed.dataset.src;armed=null}
 function row(p){
   const li=el('li'),a=el('a'),box=el('div'),line=el('div');
@@ -123,7 +132,7 @@ function draw(){
   $('more').hidden=v.length<=n;
   $('msg').hidden=v.length>0;
 }
-for(const b of document.querySelectorAll('nav button'))b.addEventListener('click',()=>{tab=b.dataset.t;n=60;save('cw-tab',tab);draw();scrollTo(0,Math.min(scrollY,document.querySelector('header').offsetHeight))});
+for(const b of document.querySelectorAll('nav button'))b.addEventListener('click',()=>{tab=b.dataset.t;n=60;save('cw-tab',tab);draw();scrollTo(0,Math.min(scrollY,$('hero').offsetHeight))});
 $('more').addEventListener('click',()=>{n+=60;draw()});
 addEventListener('visibilitychange',()=>{if(document.hidden&&posts.length)save('cw-seen',new Date().toISOString())});
 
@@ -167,6 +176,13 @@ async function refresh(){
   $('msg').textContent='No posts here yet. The next scan will add them.';
   status(s);draw();
 }
+$('go').addEventListener('click',async()=>{
+  const old=new Set(posts.map(p=>p.url+p.text)),had=posts.length;
+  $('go').disabled=true;$('go').textContent='Checking';$('prog').textContent='';
+  try{await refresh();const c=posts.filter(p=>!old.has(p.url+p.text)).length;$('prog').textContent=had&&c?c+' new post'+(c>1?'s':'')+' loaded.':'You have the latest posts.'}
+  catch{$('prog').textContent='Could not check. Try again in a moment.'}
+  $('go').disabled=false;$('go').textContent='Check now';setTimeout(()=>{$('prog').textContent=''},6000);
+});
 refresh().catch(fail);setInterval(()=>{if(!document.hidden)refresh().catch(fail)},5*6e4);
 draw();
 }
