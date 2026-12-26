@@ -1,0 +1,4 @@
+[
+ {"date": "2026-12-26", "time": "08:40", "added": "2026-12-26T01:10:49Z", "cat": "world", "kind": "incident", "who": "Woolworths Australia", "text": "keeps online shopping down until New Year after two attacks", "note": "Report says 14 million customers' data accessed. Date is the news report's.", "url": "https://ibtimes.com.au/australia-cyberattacks-stolen-data-scams-1881916", "source": "IBTimes Australia"},
+ {"date": "2026-12-26", "time": "08:40", "added": "2026-12-26T01:10:49Z", "cat": "world", "kind": "measure", "who": "Australia", "text": "shuts over 100 government portals for Christmas as a precaution", "note": "Follows a wave of breaches. Date shown is the news report's.", "url": "https://ibtimes.com.au/australia-cyberattacks-stolen-data-scams-1881916", "source": "IBTimes Australia"}
+]
