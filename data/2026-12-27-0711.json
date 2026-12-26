@@ -1,0 +1,4 @@
+[
+ {"date": "2026-12-27", "time": "03:19", "added": "2026-12-26T23:11:07Z", "cat": "world", "kind": "incident", "who": "Orlando Health", "text": "says attack that took hospital systems offline is contained", "note": "US. Appointments delayed or cancelled. No date yet for full restoration.", "url": "https://www.wesh.com/article/orlando-health-cyberattack-contained-system-restoration/74796422", "source": "WESH"},
+ {"date": "2026-12-25", "time": "", "added": "2026-12-26T23:11:07Z", "cat": "world", "kind": "incident", "who": "Zurich Life Japan", "text": "reports breach that may affect up to 1.5 million records", "note": "Customer and agent portals suspended. No bank or card data found exposed.", "url": "https://frenchbreaches.com/en/alertes/zurich-insurance-japan-hack-data-leak-1-5-million-my4bd0b5yz4vqjjbtvr", "source": "FrenchBreaches"}
+]
