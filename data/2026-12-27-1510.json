@@ -1,0 +1,4 @@
+[
+ {"date": "2026-12-26", "time": "", "added": "2026-12-27T07:10:48Z", "cat": "world", "kind": "incident", "who": "HelloFresh", "text": "says attackers used AI to access customer data across its brands", "note": "No passwords or full payment details exposed. Number affected not given.", "url": "https://www.1news.co.nz/2026/12/26/hellofresh-confirms-cyber-attack-no-return-time-yet-for-foodstuffs/", "source": "1News"},
+ {"date": "2026-12-26", "time": "", "added": "2026-12-27T07:10:48Z", "cat": "world", "kind": "incident", "who": "Foodstuffs", "text": "keeps New World, Pak'nSave websites offline after attack attempt", "note": "New Zealand grocer. Checking if some customer invoices were accessed.", "url": "https://www.1news.co.nz/2026/12/26/hellofresh-confirms-cyber-attack-no-return-time-yet-for-foodstuffs/", "source": "1News"}
+]
