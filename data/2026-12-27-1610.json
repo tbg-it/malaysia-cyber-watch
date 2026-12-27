@@ -1,0 +1,4 @@
+[
+ {"date": "2026-12-27", "time": "14:46", "added": "2026-12-27T08:10:24Z", "cat": "world", "kind": "incident", "who": "New Zealand Police", "text": "report suspected data theft from an externally run system", "note": "Core systems unaffected. Detected on 24 Dec; type of data not yet known.", "url": "https://www.malaymail.com/news/world/2026/12/27/new-zealand-police-report-suspected-data-breach-say-core-systems-unaffected/248640", "source": "Malay Mail"},
+ {"date": "2026-12-26", "time": "", "added": "2026-12-27T08:10:24Z", "cat": "world", "kind": "incident", "who": "Rogers", "text": "says intruder reached a system holding customer details", "note": "Canada. Internet and TV customers in some provinces. Number not given.", "url": "https://www.nacionale.com/en/articles/has-rogers-been-hacked-before-march-2026-fido-breach-2020-vendor-2022-outage", "source": "Nacionale"}
+]
