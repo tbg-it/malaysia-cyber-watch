@@ -1,0 +1,4 @@
+[
+ {"date": "2026-12-29", "time": "07:29", "added": "2026-12-29T05:10:31Z", "cat": "my", "kind": "incident", "who": "Standard Chartered", "text": "restores online banking, says cause was not a cyberattack", "note": "Monday's outage hit Malaysia, Singapore and Hong Kong. Probe continues.", "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/standard-chartered-restores-digital-banking-says-wasn-t-cybersecurity-issue", "source": "Free Malaysia Today"},
+ {"date": "2026-12-29", "time": "12:54", "added": "2026-12-29T05:10:31Z", "cat": "world", "kind": "incident", "who": "Citrix", "text": "cloud device-management service breached, customer data exposed", "note": "Broken into on 24 Dec. Number of customers affected not disclosed.", "url": "https://cybersecuritynews.com/citrix-cloud-breach", "source": "Cyber Security News"}
+]
